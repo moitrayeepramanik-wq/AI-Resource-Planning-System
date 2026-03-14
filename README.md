@@ -56,8 +56,9 @@ The system uses the following datasets:
 
 * Python
 * Machine Learning (Scikit-learn)
-* Pandas & NumPy
+* Pandas 
 * Flask / FastAPI
+* Scikit-learn
 * HTML, CSS, JavaScript
 
 ---
